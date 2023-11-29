@@ -21,7 +21,10 @@ Site: https://www.ibm.com/us-en
 
 ## Teams
 
+![Photo on 11-29-23 at 12 51 PM](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/b6fb9713-f02e-440f-aa1f-cf6156ca57fc)
 Sharan will be the CEO taking care of what direction the company will be going in. Which people we are going to partner with and how we will deal with them. 
+
+
 Diego will be head of Human Resources who will enforce the cultural policy and make sure that all the employees have a good workplace environment. 
 
 Wasef Boughzala
@@ -29,7 +32,9 @@ Wasef Boughzala
 
 Wasef is a student at California State University that is in the process of completing his bachelor’s degree in computer science. Wasef also serves as founder, head of marketing and board member of Chainz, a start-up dedicated to simplifying and securing data storage solutions through blockchain technology. His goal is to increase visibility of Chainz platform and spread awareness on ethical business practices that focus on the consumers’ needs and privacy. Wasef is dedicated to steering users to safer and more transparent platforms that prioritize users above profit.
 
-Hossin will be Head of R&D and will seek to make the existing product better than it already is. 
+Hossin will be Headof R&D and will seek to make the existing product better than it already is. 
+
+![IMG_1360](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/83907c52-e1d7-4872-8606-7db93e9c3b65)
 
 
 ## Strategy
