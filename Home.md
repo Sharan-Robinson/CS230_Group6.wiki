@@ -19,7 +19,7 @@ IBM is a global technology company with a strong focus on blockchain solutions. 
 
 Site: https://www.ibm.com/us-en
 
-D. Teams - Give a picture and a[ biography for each person ](http://borg.csueastbay.edu/~grewe/CS230/Mat/EthicsInfo/BiosStrengths.html)in the leadership of your company (which are your groupmates) and discuss their strengths related to the formation of this startup tech company.[ Read](http://borg.csueastbay.edu/~grewe/CS230/Mat/EthicsInfo/BiosStrengths.html) [this for more detailed discussion and example.](http://borg.csueastbay.edu/~grewe/CS230/Mat/EthicsInfo/BiosStrengths.html)(write in full paragraphs not bullets)
+## Teams
 
 Sharan will be the CEO taking care of what direction the company will be going in. Which people we are going to partner with and how we will deal with them. 
 Diego will be head of Human Resources who will enforce the cultural policy and make sure that all the employees have a good workplace environment. 
