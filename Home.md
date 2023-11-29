@@ -27,7 +27,7 @@ Sharan Robinson is a student at California State University that is in the proce
 ## Diego Gonzalez
 ![IMG_5199](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/bd957708-b038-4065-a68b-a068eb9b8f7b)
 
-Diego will be head of Human Resources who will enforce the cultural policy and make sure that all the employees have a good workplace environment. 
+Diego is a student at California State University that is in the process of completing his bachelor's degree in computer science. Diego also serves as the Founder, Head of Human Resources, and a Board Member at Chainz, a dynamic startup on a mission to revolutionize data storage solutions through the power of blockchain technology. I believe that a company's success is intrinsically tied to the well-being of its employees. Therefore, my role as Head of Human Resources is not merely administrative—it's a commitment to creating a workplace that nurtures creativity, encourages collaboration, and prioritizes the safety and satisfaction of each team member.
 
 ## Wasef Boughzala
 ![wasef](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/2a9cf524-1c6f-4681-a8be-995d35f391bb)
@@ -35,9 +35,10 @@ Diego will be head of Human Resources who will enforce the cultural policy and m
 Wasef is a student at California State University that is in the process of completing his bachelor’s degree in computer science. Wasef also serves as founder, head of marketing and board member of Chainz, a start-up dedicated to simplifying and securing data storage solutions through blockchain technology. His goal is to increase visibility of Chainz platform and spread awareness on ethical business practices that focus on the consumers’ needs and privacy. Wasef is dedicated to steering users to safer and more transparent platforms that prioritize users above profit.
 
 ## Hossin Alashmnali
+![IMG_1360](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/83907c52-e1d7-4872-8606-7db93e9c3b65)
+
 Hossin will be Headof R&D and will seek to make the existing product better than it already is. 
 
-![IMG_1360](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/83907c52-e1d7-4872-8606-7db93e9c3b65)
 
 
 ## Strategy
