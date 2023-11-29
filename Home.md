@@ -20,10 +20,10 @@ IBM is a global technology company with a strong focus on blockchain solutions. 
 Site: https://www.ibm.com/us-en
 
 ## Teams
-
-![Photo on 11-29-23 at 12 51 PM](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/b6fb9713-f02e-440f-aa1f-cf6156ca57fc)
+![20230925_083832](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/29e37d69-05ce-4604-99b8-a0fdc45372c2)
 Sharan will be the CEO taking care of what direction the company will be going in. Which people we are going to partner with and how we will deal with them. 
 
+![IMG_5199](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/bd957708-b038-4065-a68b-a068eb9b8f7b)
 
 Diego will be head of Human Resources who will enforce the cultural policy and make sure that all the employees have a good workplace environment. 
 
