@@ -1,5 +1,5 @@
 # Business Plan 
-## Compnay name: Chainz
+## Company name: Chainz
 
 ### Long-Term Vision Statement 
 Chainz is dedicated to simplifying and securing data storage solutions through blockchain technology. Our mission is to empower businesses with an easy-to-use, decentralized platform that ensures data integrity, privacy, and accessibility. Chainz comes from a need for secure data storage solutions While there are existing data storage solutions, Chainz distinguishes itself by combining the benefits of blockchain technology with an easy-to-use interface. This unique proposition provides businesses with a secure and accessible data storage solution.
