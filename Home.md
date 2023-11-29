@@ -20,18 +20,21 @@ IBM is a global technology company with a strong focus on blockchain solutions. 
 Site: https://www.ibm.com/us-en
 
 ## Teams
+## Sharan Robinson
 ![20230925_083832](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/29e37d69-05ce-4604-99b8-a0fdc45372c2)
-Sharan will be the CEO taking care of what direction the company will be going in. Which people we are going to partner with and how we will deal with them. 
+Sharan Robinson is a student at California State University that is in the process of completing his bachelor’s degree in computer science. Sharan also serves as founder and CEO and board member of Chainz, a start-up dedicated to simplifying and securing data storage solutions through blockchain technology. His goal is to lead the Chainz platform and take care of the integrity and long term goals of the company. Sharan is dedicated to steering the company in a positive direction for its users and its employees. 
 
+## Diego Gonzalez
 ![IMG_5199](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/bd957708-b038-4065-a68b-a068eb9b8f7b)
 
 Diego will be head of Human Resources who will enforce the cultural policy and make sure that all the employees have a good workplace environment. 
 
-Wasef Boughzala
+## Wasef Boughzala
 ![wasef](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/2a9cf524-1c6f-4681-a8be-995d35f391bb)
 
 Wasef is a student at California State University that is in the process of completing his bachelor’s degree in computer science. Wasef also serves as founder, head of marketing and board member of Chainz, a start-up dedicated to simplifying and securing data storage solutions through blockchain technology. His goal is to increase visibility of Chainz platform and spread awareness on ethical business practices that focus on the consumers’ needs and privacy. Wasef is dedicated to steering users to safer and more transparent platforms that prioritize users above profit.
 
+## Hossin Alashmnali
 Hossin will be Headof R&D and will seek to make the existing product better than it already is. 
 
 ![IMG_1360](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/83907c52-e1d7-4872-8606-7db93e9c3b65)
