@@ -25,6 +25,7 @@ Sharan will be the CEO taking care of what direction the company will be going i
 Diego will be head of Human Resources who will enforce the cultural policy and make sure that all the employees have a good workplace environment. 
 
 Wasef Boughzala
+![wasef](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/2a9cf524-1c6f-4681-a8be-995d35f391bb)
 
 Wasef is a student at California State University that is in the process of completing his bachelor’s degree in computer science. Wasef also serves as founder, head of marketing and board member of Chainz, a start-up dedicated to simplifying and securing data storage solutions through blockchain technology. His goal is to increase visibility of Chainz platform and spread awareness on ethical business practices that focus on the consumers’ needs and privacy. Wasef is dedicated to steering users to safer and more transparent platforms that prioritize users above profit.
 
