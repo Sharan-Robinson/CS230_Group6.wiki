@@ -37,7 +37,8 @@ Wasef is a student at California State University that is in the process of comp
 ## Hossin Alashmnali
 ![IMG_1360](https://github.com/Sharan-Robinson/CS230_Group6/assets/89362113/83907c52-e1d7-4872-8606-7db93e9c3b65)
 
-Hossin will be Headof R&D and will seek to make the existing product better than it already is. 
+Leading R&D at Silicon Valley startup Chainz is Hossin Alashmali, a visionary Cal State East Bay alumnus. As the team's leader, we drive breakthroughs in decentralized systems, blockchain, and artificial intelligence. Our path is characterized by an unwavering quest for perfection, revolutionizing sectors, and building a future in which technology empowers people. Based on cooperation and honesty, Chainz is an example of group intelligence. Our story is told one breakthrough at a time as we make our way through the constantly changing tech landscape. At Chainz, we go beyond simply keeping up with the times to define the future in a hundred words.
+
 
 
 
