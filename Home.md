@@ -1,4 +1,5 @@
 # Business Plan 
+Youtube video: https://www.youtube.com/watch?v=QGBHk1Mh4l4&t=5s&ab_channel=SharanRobinson
 ## Company name: Chainz
 
 ### Long-Term Vision Statement 
